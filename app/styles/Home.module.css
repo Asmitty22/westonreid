@@ -1,0 +1,406 @@
+@font-face {
+  font-family: "Segoe Bold";
+  src: url("/fonts/Segoe-UI-Bold.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Segoe";
+  src: url("/fonts/Segoe-UI.woff") format("woff");
+}
+
+:global(html) {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+:global(body) {
+  width: 100%;
+  margin: 0px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  font-family: 'Segoe', 'Segoe UI', Tahoma, sans-serif;
+  background-color: #0D0D0D;
+  color: white;
+}
+
+:global(button) {
+  cursor: pointer;
+}
+
+:global(a) {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+:global(a:hover) {
+  text-decoration: none;
+  color: #3D5BD4;
+}
+
+/* First section */
+.firstContainer {
+  position: relative;
+  width: 100%;
+}
+
+.westonBackground {
+  top: -20%;
+  left: -5%;
+  width: 50%;
+  height: 100%;
+  z-index: -1;
+  position: absolute;
+  background: url('/images/westonLogoLarge.png') center/cover no-repeat;
+}
+
+.firstContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin: auto;
+  width: 90%;
+  padding-right: 20px;
+  padding-left: 20px;
+  text-align: left;
+  height: 75vh;
+}
+
+.firstH {
+  font-size: 64px;
+  margin: 0px;
+  padding-bottom: 15px;
+}
+
+.firstP {
+  margin: 0px;
+  font-size: 22px;
+  padding-bottom: 15px;
+}
+
+.forms {
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 35px;
+}
+
+.forms button {
+  background: #0D0D0D;
+  border: 1px solid #3D5BD4;
+  border-radius: 24px;
+  font-size: 22px;
+  color: #3D5BD4;
+  padding: 10px 30px;
+}
+
+/* Call now */
+.callnow {
+  border-top: #828282 1px solid;
+  border-bottom: #828282 1px solid;
+  background: #131313;
+  padding: 25px;
+  margin: auto;
+}
+
+.callnow h2 {
+  font-size: 40px;
+  color: white;
+  text-align: center;
+}
+
+/* Quality Care */
+.qualityCare {
+  text-align: center;
+  margin: auto;
+}
+
+.qualityh2 {
+  font-size: 40px !important;
+}
+
+.ExamplesGrid {
+  display: grid;
+  width: 80%;
+  margin: auto;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  column-gap: 25px;
+  row-gap: 25px;
+}
+
+.example {
+  display: grid;
+  align-items: center;
+  margin: auto;
+  text-align: center;
+}
+
+.example p,
+.example h2 {
+  font-size: 20px;
+}
+
+.example button {
+  background: #3D5BD4;
+  border-radius: 24px;
+  font-size: 22px;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  width: 75%;
+}
+
+.presettle {
+  background: #3D5BD4;
+  border-radius: 24px;
+  font-size: 22px;
+  color: white;
+  border: none;
+  padding: 9px 23px;
+  width: 30%;
+}
+
+/* Section grids */
+.sectionGrids {
+  display: grid;
+  width: 70%;
+  margin: auto;
+  grid-template-columns: 1fr 1fr;
+  text-align: left;
+  align-items: center;
+  column-gap: 45px;
+  row-gap: 45px;
+  margin-top: 50px;
+}
+
+.gridsh2 {
+  font-size: 40px;
+}
+
+.gridsp {
+  font-size: 20px;
+}
+
+.provider {
+  font-size: 20px;
+  text-decoration: underline;
+  font-style: italic;
+}
+
+.gridImg {
+  margin: auto;
+  text-align: center;
+}
+
+.suitcase { width: auto; }
+.listitem { width: auto; }
+.thumbs { width: auto; }
+.tie { width: auto; }
+
+/* Footer */
+.footer {
+  background-color: #333333;
+  padding: 10px;
+}
+
+.topNav {
+  padding: 10px;
+}
+
+.footercontainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 99%;
+  margin: auto;
+}
+
+.footercontainer h2 {
+  font-size: 33px;
+  color: white;
+  font-family: 'Segoe Bold', sans-serif;
+}
+
+.westonFooter {
+  text-align: center;
+}
+
+.footer ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.footer a {
+  color: #fff;
+  font-size: 16px;
+}
+
+.footer a:hover {
+  color: #3D5BD4;
+}
+
+/* Radial backgrounds */
+.radialBlue {
+  background: radial-gradient(circle at 50% 50%, #3D5BD45C 0%, transparent 100%);
+  top: 75%;
+  left: -65%;
+  width: 100%;
+  height: 700px;
+  position: absolute;
+  opacity: 0.5;
+  filter: blur(50px);
+  z-index: -1;
+}
+
+.radialBlue2 {
+  background: radial-gradient(circle at 50% 50%, #3D5BD45C 0%, transparent 100%);
+  top: 200%;
+  left: -65%;
+  width: 100%;
+  height: 700px;
+  position: absolute;
+  opacity: 0.5;
+  filter: blur(50px);
+  z-index: -1;
+}
+
+.radialGreen {
+  background: radial-gradient(circle at 50% 50%, #3DD4A65C 0%, transparent 100%);
+  top: -15%;
+  left: 80%;
+  width: 100%;
+  height: 750px;
+  position: absolute;
+  opacity: 0.5;
+  filter: blur(50px);
+  z-index: -1;
+}
+
+.radialGreen2 {
+  background: radial-gradient(circle at 50% 50%, #3DD4A65C 0%, transparent 100%);
+  top: 110%;
+  left: 65%;
+  width: 100%;
+  height: 750px;
+  position: absolute;
+  opacity: 0.5;
+  filter: blur(50px);
+  z-index: -1;
+}
+
+.radialGreen3 {
+  background: radial-gradient(circle at 50% 50%, #3DD4A65C 0%, transparent 100%);
+  top: 240%;
+  left: 65%;
+  width: 100%;
+  height: 750px;
+  position: absolute;
+  opacity: 0.5;
+  filter: blur(50px);
+  z-index: -1;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1050px) {
+  .qualityh2 { font-size: 30px !important; }
+  .firstH { font-size: 32px; }
+  .firstP { font-size: 16px; }
+  .qualityCare h2 { font-size: 20px; }
+  .callnow h2 { font-size: 20px; }
+  .gridsh2 { font-size: 20px; }
+  .gridsp { font-size: 16px; }
+  .provider { font-size: 16px; }
+
+  .firstContent {
+    grid-template-columns: 1fr;
+    height: 65vh;
+  }
+
+  .ExamplesGrid {
+    grid-template-columns: 1fr;
+    row-gap: 70px;
+  }
+
+  .sectionGrids {
+    row-gap: 15px;
+    margin-top: 50px;
+    width: 90%;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "item1"
+      "item2"
+      "item4"
+      "item3"
+      "item5"
+      "item6";
+  }
+
+  .item4 { grid-area: item4; }
+  .item3 { grid-area: item3; }
+
+  .suitcase, .tie, .listitem, .thumbs { width: 50%; }
+
+  .forms button {
+    font-size: 14px;
+    width: 100%;
+    padding: 5px 15px;
+  }
+
+  .forms { justify-content: center; }
+
+  .presettle {
+    width: 55%;
+  }
+
+  .example button {
+    width: 75%;
+    font-size: 16px;
+  }
+
+  .westonBackground {
+    left: 10%;
+    top: -30%;
+  }
+
+  .westonFooter {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .footercontainer {
+    display: block;
+  }
+
+  .footercontainer li {
+    margin-bottom: 17px;
+  }
+
+  .footer li {
+    display: block;
+  }
+
+  .radialBlue {
+    top: 40%;
+    left: -25%;
+    height: 1500px;
+    opacity: 0.75;
+  }
+
+  .radialBlue2 {
+    top: 220%;
+    left: -25%;
+    height: 1500px;
+    opacity: 0.75;
+  }
+
+  .radialGreen,
+  .radialGreen2,
+  .radialGreen3 {
+    display: none;
+  }
+}
