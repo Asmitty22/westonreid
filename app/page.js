@@ -20,7 +20,7 @@ export default function Home() {
         <div className={s.navInner}>
           <Link href="/" className={s.logoMark}>
             <span className={s.logoW}>Weston</span>
-            <span className={s.logoR}>Reid</span>
+            <span className={s.logoR}> Reid</span>
             <span className={s.logoDot} />
           </Link>
 
