@@ -30,10 +30,10 @@ export default function Home() {
 
           <div className={`${s.navRight} ${menuOpen ? s.navRightOpen : ''}`}>
             <Link href="/" className={s.navLink} onClick={() => setMenuOpen(false)}>Home</Link>
-            <Link href="/presettlement" className={s.navLink} onClick={() => setMenuOpen(false)}>Legal Funding</Link>
-            <Link href="/medicalservicing" className={s.navLink} onClick={() => setMenuOpen(false)}>Medical Financing</Link>
-            <a href="mailto:info@westonreid.com" className={s.navLink} onClick={() => setMenuOpen(false)}>Contact</a>
-            <Link href="/login" className={s.navContact} onClick={() => setMenuOpen(false)}>Client Login</Link>
+            <a href="#services" className={s.navLink} onClick={() => setMenuOpen(false)}>Legal Funding</a>
+            <a href="#solutions" className={s.navLink} onClick={() => setMenuOpen(false)}>Medical Financing</a>
+            <a href="#contactinfo" className={s.navLink} onClick={() => setMenuOpen(false)}>Contact</a>
+            <a href="#contactinfo" className={s.navContact} onClick={() => setMenuOpen(false)}>Client Login</a>
           </div>
         </div>
       </nav>
@@ -60,15 +60,15 @@ export default function Home() {
           </p>
 
           <div className={s.heroCtas} data-aos="fade-up" data-aos-delay="240">
-            <Link href="/presettlement">
+            <a href="#services">
               <button className={s.btnSolid}>
                 Pre-Settlement Loans
                 <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
               </button>
-            </Link>
-            <Link href="/medicalservicing">
+            </a>
+            <a href="#solutions">
               <button className={s.btnOutline}>Medical Financing</button>
-            </Link>
+            </a>
           </div>
         </div>
       </section>
@@ -77,7 +77,7 @@ export default function Home() {
       <div className={s.divider}><div className={s.dividerLine} /></div>
 
       {/* ── PRE-SETTLEMENT SERVICES ── */}
-      <section className={s.services}>
+      <section className={s.services} id="services">
         <div className={s.servicesHeader}>
           <div className={s.sectionLabel} data-aos="fade-up">Pre-Settlement Loans</div>
           <h2 className={s.sectionH2} data-aos="fade-up" data-aos-delay="80">
@@ -112,12 +112,12 @@ export default function Home() {
         </div>
 
         <div className={s.servicesCta} data-aos="fade-up" data-aos-delay="250">
-          <Link href="/presettlement">
+          <a href="#contactinfo">
             <button className={s.btnSolid}>
               Apply Now
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
             </button>
-          </Link>
+          </a>
         </div>
       </section>
 
@@ -125,7 +125,7 @@ export default function Home() {
       <div className={s.divider}><div className={s.dividerLine} /></div>
 
       {/* ── NUMBERED SECTIONS ── */}
-      <section className={s.sections}>
+      <section className={s.sections} id="solutions">
         {/* 01 — Attorney Solutions */}
         <div className={s.sectionRow} data-aos="fade-up">
           <div className={s.sectionNumber}>01</div>
@@ -231,9 +231,9 @@ export default function Home() {
             <h4 className={s.footerColTitle}>Navigation</h4>
             <div className={s.footerLinks}>
               <Link href="/" className={s.footerLink}>Home</Link>
-              <Link href="/presettlement" className={s.footerLink}>Legal Funding</Link>
-              <Link href="/medicalservicing" className={s.footerLink}>Medical Financing</Link>
-              <Link href="/login" className={s.footerLink}>Client Login</Link>
+              <a href="#services" className={s.footerLink}>Legal Funding</a>
+              <a href="#solutions" className={s.footerLink}>Medical Financing</a>
+              <a href="#contactinfo" className={s.footerLink}>Client Login</a>
             </div>
           </div>
 
